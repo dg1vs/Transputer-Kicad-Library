@@ -64,7 +64,7 @@
 				)
 			)
 		)
-		(property "Digikey" ""
+		(property "Digikey" "16.12.26-A"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -78,6 +78,17 @@
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "16.12.26-B"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4391,18 +4402,6 @@
 				(font
 					(size 1.27 1.27)
 				)
-			)
-		)
-		(property "MP" ""
-			(at 25.146 4.826 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
 			)
 		)
 		(property "Digikey" ""
@@ -12629,19 +12628,17 @@
 				)
 			)
 		)
-		(property "MP" "J1B1211CCD"
+		(property "Digikey" ""
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify bottom)
 			)
 		)
-		(property "Digikey" ""
+		(property "MPN" "J1B1211CCD"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12983,19 +12980,17 @@
 				)
 			)
 		)
-		(property "MP" "Mega Pro Embed CH340G / ATmega2560"
+		(property "Digikey" ""
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify bottom)
 			)
 		)
-		(property "Digikey" ""
+		(property "MPN" "Mega Pro Embed CH340G / ATmega2560"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16943,6 +16938,16 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C19829658"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "ki_keywords" "inverter cmos "
 			(at 0 0 0)
 			(show_name no)
@@ -17145,6 +17150,16 @@
 			)
 		)
 		(property "Digikey" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C22469967"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17361,19 +17376,27 @@
 				)
 			)
 		)
-		(property "MP" "SN74LVC2GU04"
+		(property "Digikey" ""
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify bottom)
 			)
 		)
-		(property "Digikey" ""
+		(property "MPN" "SN74LVC2GU04"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C41430939"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18122,18 +18145,6 @@
 				(font
 					(size 1.27 1.27)
 				)
-			)
-		)
-		(property "MP" ""
-			(at 0 18.542 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
 			)
 		)
 		(property "Digikey" ""
@@ -22195,6 +22206,16 @@
 			)
 		)
 		(property "Digikey" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C7372013"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
